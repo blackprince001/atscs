@@ -11,5 +11,6 @@ wheels/
 models/
 runs/
 wandb/
+*.zip
 
 .ruff_cache/
