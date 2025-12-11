@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "atscs"
+version = "0.1.0"
+description = "Adaptive Traffic Signal Control System (ATSCS) - RL-based traffic light optimization"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+  "gymnasium>=0.28.1",
+  "stable-baselines3>=2.0.0",
+  "pygame>=2.5.0",
+  "numpy>=1.24.0",
+  "wandb>=0.15.0",
+  "shimmy>=1.1.0",
+  "ruff>=0.14.8",
+  "tensorboard>=2.14.0",
+]
+
+[project.scripts]
+train_a = "atscs.scripts.train_scenario_a:main"
+train_b = "atscs.scripts.train_scenario_b:main"
+train_c = "atscs.scripts.train_scenario_c:main"
+train_all = "atscs.scripts.train_all_scenarios:main"
+eval = "atscs.scripts.evaluate:main"
+
+
+[tool.setuptools]
+packages = ["atscs", "atscs.scripts"]
+
+[tool.ruff]
+indent-width = 2
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "B"]
+ignore = ["B011", "E402", "E741"]
