@@ -32,7 +32,7 @@ from atscs.renderer import TrafficRenderer
 TEST_MAX_SPEED = 9.0  # m/s (~32 km/h, realistic city speed)
 TEST_SPAWN_SPEED = 7.0  # m/s (initial spawn speed, slightly below max)
 TEST_SPAWN_RATE = 0.008  # 0.8% per tick (~5 cars/min/lane - moderate traffic)
-TEST_PHASE_DURATION = 10.0  # seconds per phase
+TEST_PHASE_DURATION = 20.0  # seconds per phase
 # Reduced but still realistic acceleration/deceleration
 TEST_IDM_A = 1.5  # m/s² (realistic car acceleration, reduced from typical 2-3)
 TEST_IDM_B = 2.5  # m/s² (realistic car deceleration, reduced from typical 3-5)
